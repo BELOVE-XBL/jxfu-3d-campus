@@ -18,7 +18,7 @@ function buildScience() {
   for (let i = 0; i < 4; i++) addBox(g, 8.6 - i * 0.5, 0.42 - i * 0.1, 0.52, MAT.stone, 0, (0.42 - i * 0.1) / 2, 3.8 + i * 0.42);
   textPlate(g, '科技楼', 0, 4.4, 3.29, { w: 2.6, h: 0.62, bg: '#1e3f4e', color: '#f4ecd8', border: '#d7b56d', borderW: 4, font: '700 120px "Noto Serif SC",serif' });
   addRooftopUnit(g, -4.7, 5.06, -2.1, 0.9, 0.6, 0.32);
-  addRooftopUnit(g, 4.4, 5.06, 0.9, 0.6, 0.32);
+  addRooftopUnit(g, 4.4, 5.06, 0.9, 0.9, 0.6, 0.32);
   TREE_EXCLUDE.push({ x: 30.5, z: 14.5, r: 8.8 });
 }
 
@@ -71,7 +71,7 @@ function buildCommercial() {
   // 入口小牌坊
   addBox(g, 0.14, 3.4, 0.14, MAT.woodDark, 0.1, 1.7, 2.35);
   addBox(g, 0.14, 3.4, 0.14, MAT.woodDark, 3.0, 1.7, 2.35);
-  addBox(g, 0.14, 0.2, MAT.woodDark, 1.55, 3.4, 2.35);
+  addBox(g, 3.5, 0.14, 0.2, MAT.woodDark, 1.55, 3.4, 2.35);
   textPlate(g, '商业街', 1.55, 3.04, 2.38, { w: 2.4, h: 0.56, bg: '#78301f', color: '#f8ead0', border: '#d9b265', borderW: 4, font: '700 120px "Noto Serif SC",serif' });
   TREE_EXCLUDE.push({ x: -10.2, z: -9.4, r: 5.8 });
 }
